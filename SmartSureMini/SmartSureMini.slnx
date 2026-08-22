@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AuthenticationService.Tests/AuthenticationService.Tests.csproj" />
+  <Project Path="AuthenticationService/AuthenticationService.csproj" />
+  <Project Path="PolicyService.Tests/PolicyService.Tests.csproj" />
+  <Project Path="PolicyService/PolicyService.csproj" />
+</Solution>
